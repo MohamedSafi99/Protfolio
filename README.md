@@ -17,3 +17,21 @@ Modern portfolio showcasing my work as a Data Engineer & Software Developer, bui
 - **Tools**: GitHub Actions, ESLint, Prettier
 
 ## 📂 Project Structure
+src/
+├── components/ # All React components
+├── styles/ # Global CSS
+├── assets/ # Images & PDFs
+└── App.js # Main entry point
+
+
+## 🖥 Local Setup
+```bash
+git clone https://github.com/MohamedSafi99/Portfolio.git
+cd Portfolio
+npm install
+npm start
+
+## How I Built a Performance-Optimized Portfolio
+- Section 1: Choosing the tech stack
+- Section 2: Overcoming animation challenges
+- Section 3: Deployment lessons
