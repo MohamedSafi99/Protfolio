@@ -1,0 +1,6 @@
+footer {
+    background: rgba(15, 15, 35, 0.95);
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid var(--glass-border);
+  }
